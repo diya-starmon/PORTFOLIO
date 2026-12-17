@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diya Starmon — Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Responsive Rapunzel Sundrop Lily Opening -->
+  <div class="flower-intro" id="flowerIntro" role="button" tabindex="0" aria-label="Tap to enter portfolio">
+    <div class="flower-aura"></div>
+    <div class="flower-stage">
+      <svg class="rapunzel-flower" viewBox="0 0 420 520">
+        <defs>
+          <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="30%" stop-color="#fff4a8"/>
+            <stop offset="65%" stop-color="#ffbb2e"/>
+            <stop offset="100%" stop-color="#ff6b00" stop-opacity="0"/>
+          </radialGradient>
+
+          <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3e6b2c"/>
+            <stop offset="55%" stop-color="#224219"/>
+            <stop offset="100%" stop-color="#12260e"/>
+          </linearGradient>
+
+          <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#4e8238"/>
+            <stop offset="55%" stop-color="#254c1e"/>
+            <stop offset="100%" stop-color="#11260f"/>
+          </linearGradient>
+
+          <linearGradient id="lilyPetalGold" x1="0%" y1="100%" x2="15%" y2="0%">
+            <stop offset="0%" stop-color="#9c1433"/>
+            <stop offset="26%" stop-color="#f27d16"/>
+            <stop offset="58%" stop-color="#ffb62b"/>
+            <stop offset="100%" stop-color="#ffdb73"/>
+          </linearGradient>
+
+          <linearGradient id="lilyPetalFront" x1="50%" y1="0%" x2="50%" y2="100%">
+            <stop offset="0%" stop-color="#a81739"/>
+            <stop offset="24%" stop-color="#f7891b"/>
+            <stop offset="55%" stop-color="#ffbd38"/>
+            <stop offset="100%" stop-color="#ffd56b"/>
+          </linearGradient>
+
+          <radialGradient id="crimsonThroat" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="#ffea75"/>
+            <stop offset="28%" stop-color="#d61c4e"/>
+            <stop offset="72%" stop-color="#8f0f2e"/>
+            <stop offset="100%" stop-color="#6b0a22" stop-opacity="0"/>
+          </radialGradient>
+
+          <filter id="goldenBloom" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="3.2" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Stem & Ribbed Foliage Base -->
+        <g class="sundrop-stem-group">
+          <path class="sundrop-stem" d="M214,485 C242,390 256,300 222,205" fill="none" stroke="url(#stemGrad)" stroke-width="11" stroke-linecap="round"/>
+          <!-- Mid stem leaf -->
+          <path d="M234,310 C205,292 178,286 156,296 C178,312 206,318 234,310 Z" fill="url(#leafGrad)"/>
+          <!-- Base clustered leaves -->
+          <path d="M215,475 C182,422 146,396 122,402 C142,438 175,468 215,475 Z" fill="url(#leafGrad)"/>
+          <path d="M215,480 C166,444 120,438 92,456 C125,478 168,486 215,480 Z" fill="url(#leafGrad)"/>
+          <path d="M218,482 C258,438 296,422 325,436 C298,464 260,478 218,482 Z" fill="url(#leafGrad)"/>
+          <path d="M216,492 C172,482 128,494 102,516 C144,518 184,512 216,492 Z" fill="url(#leafGrad)"/>
+          <path d="M218,492 C258,478 302,486 332,508 C294,514 256,508 218,492 Z" fill="url(#leafGrad)"/>
+          <path d="M216,472 C232,422 254,386 276,376 C268,418 248,452 216,472 Z" fill="url(#leafGrad)"/>
+        </g>
+
+        <!-- Flower Head centered at (216, 185) -->
+        <g transform="translate(216, 185)" class="sundrop-head">
+          <!-- Back/Upper 3 Wavy Lily Petals -->
+          <g class="lily-petal lp-top">
+            <path d="M0,0 C-26,-36 -42,-88 -26,-118 C-14,-130 -6,-122 4,-132 C18,-122 34,-86 24,-34 C16,-14 8,-4 0,0 Z" fill="url(#lilyPetalGold)"/>
+            <path d="M0,-6 C-6,-42 -8,-84 -2,-116" fill="none" stroke="#ffef9e" stroke-opacity="0.45" stroke-width="1.4"/>
+          </g>
+
+          <g class="lily-petal lp-left-top">
+            <path d="M0,0 C-36,-18 -96,-34 -124,-10 C-138,4 -132,14 -146,24 C-118,32 -74,28 -30,14 C-14,8 -6,4 0,0 Z" fill="url(#lilyPetalGold)"/>
+            <path d="M-8,0 C-48,-6 -88,-4 -122,12" fill="none" stroke="#ffef9e" stroke-opacity="0.45" stroke-width="1.4"/>
+          </g>
+
+          <g class="lily-petal lp-right-top">
+            <path d="M0,0 C24,-34 62,-82 98,-76 C118,-72 114,-56 130,-48 C108,-24 68,2 24,8 C10,8 4,4 0,0 Z" fill="url(#lilyPetalGold)"/>
+            <path d="M8,-4 C42,-28 78,-48 110,-52" fill="none" stroke="#ffef9e" stroke-opacity="0.45" stroke-width="1.4"/>
+          </g>
+
+          <!-- Front/Lower 3 Curled Lily Petals -->
+          <g class="lily-petal lp-left-low">
+            <path d="M0,0 C-46,8 -102,28 -124,68 C-136,92 -118,118 -88,114 C-98,104 -102,94 -92,82 C-66,54 -34,34 0,0 Z" fill="url(#lilyPetalFront)"/>
+            <path d="M-8,8 C-52,24 -88,52 -108,88" fill="none" stroke="#ffef9e" stroke-opacity="0.45" stroke-width="1.4"/>
+          </g>
+
+          <g class="lily-petal lp-right-low">
+            <path d="M0,0 C42,-4 102,12 134,46 C152,68 144,96 116,98 C126,86 124,72 108,60 C78,38 38,22 0,0 Z" fill="url(#lilyPetalFront)"/>
+            <path d="M10,4 C54,14 96,34 124,68" fill="none" stroke="#ffef9e" stroke-opacity="0.45" stroke-width="1.4"/>
+          </g>
+
+          <g class="lily-petal lp-bottom">
+            <path d="M0,0 C-28,24 -52,62 -40,98 C-30,124 -8,128 2,136 C16,126 36,112 42,84 C46,52 24,22 0,0 Z" fill="url(#lilyPetalFront)"/>
+            <path d="M0,10 C-2,48 -2,88 2,122" fill="none" stroke="#ffef9e" stroke-opacity="0.45" stroke-width="1.4"/>
+          </g>
+
+          <!-- Crimson Star Throat & Luminescent Golden Speckles -->
+          <g class="sundrop-throat">
+            <path d="M0,-44 L14,-16 L46,-26 L22,2 L48,26 L14,18 L2,48 L-12,18 L-46,28 L-22,2 L-48,-22 L-14,-16 Z" fill="url(#crimsonThroat)"/>
+            <g fill="#fff099" opacity="0.9">
+              <circle cx="-14" cy="-12" r="2.2"/><circle cx="12" cy="-18" r="2"/>
+              <circle cx="24" cy="-6" r="1.8"/><circle cx="-26" cy="-4" r="2"/>
+              <circle cx="-18" cy="14" r="2.3"/><circle cx="18" cy="12" r="2.1"/>
+              <circle cx="4" cy="24" r="1.9"/><circle cx="-4" cy="-24" r="1.8"/>
+              <circle cx="-32" cy="8" r="1.4"/><circle cx="32" cy="6" r="1.5"/>
+              <circle cx="-8" cy="6" r="2.2"/><circle cx="9" cy="-4" r="2"/>
+              <circle cx="22" cy="-22" r="1.4"/><circle cx="-22" cy="-20" r="1.5"/>
+              <circle cx="12" cy="30" r="1.5"/><circle cx="-14" cy="28" r="1.4"/>
+            </g>
+          </g>
+
+          <!-- Glowing Golden Spiraled Stamens / Tendrils -->
+          <g class="sundrop-stamens" filter="url(#goldenBloom)" fill="none" stroke="#ffe566" stroke-linecap="round">
+            <!-- Long sweeping left filament -->
+            <path d="M0,4 C-22,-28 -54,-62 -76,-116 C-80,-128 -70,-134 -68,-122" stroke-width="3.2"/>
+            <circle cx="-69" cy="-122" r="3" fill="#fff9cc" stroke="none"/>
+            <!-- Tall central tight spiral -->
+            <path d="M0,4 C10,-28 24,-64 14,-88 C6,-104 -14,-100 -18,-86 C-22,-72 -6,-64 4,-72 C12,-78 6,-88 -2,-84" stroke-width="3"/>
+            <!-- Shorter inner-left curly spiral -->
+            <path d="M0,4 C-10,-16 -18,-40 -26,-48 C-34,-54 -40,-44 -34,-36 C-28,-30 -20,-36 -24,-42" stroke-width="2.6"/>
+          </g>
+
+          <!-- Golden Heart Surge -->
+          <circle class="flower-core-halo" cx="0" cy="0" r="76" fill="url(#coreGlow)"/>
+          <circle class="flower-core" cx="0" cy="0" r="9" fill="#fffbe0"/>
+        </g>
+      </svg>
+
+      <div class="flower-sparks">
+        <span style="--a:12deg; --d:155px; --delay:0.65s"></span>
+        <span style="--a:42deg; --d:175px; --delay:0.78s"></span>
+        <span style="--a:76deg; --d:145px; --delay:0.6s"></span>
+        <span style="--a:108deg; --d:180px; --delay:0.85s"></span>
+        <span style="--a:138deg; --d:150px; --delay:0.7s"></span>
+        <span style="--a:168deg; --d:170px; --delay:0.82s"></span>
+        <span style="--a:198deg; --d:160px; --delay:0.68s"></span>
+        <span style="--a:228deg; --d:182px; --delay:0.88s"></span>
+        <span style="--a:258deg; --d:148px; --delay:0.64s"></span>
+        <span style="--a:288deg; --d:172px; --delay:0.76s"></span>
+        <span style="--a:318deg; --d:158px; --delay:0.72s"></span>
+        <span style="--a:346deg; --d:176px; --delay:0.8s"></span>
+      </div>
+    </div>
+    <span class="flower-skip">Tap to enter</span>
+  </div>
+
+  <!-- Continuous scroll-driven frame animation -->
+  <canvas id="stage"></canvas>
+  <div class="canvas-scrim" aria-hidden="true"></div>
+
+  <div class="page-content">
+    <!-- Header & Navigation -->
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand">
+          <span>DIYA <span class="brand-accent">STARMON</span></span>
+          <span class="brand-tag">BCA '26–'29</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#timeline">Activities</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-controls">
+          <button type="button" class="icon-btn" id="themeToggle">Light Mode</button>
+          <button type="button" class="hamburger" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 6h18M3 12h18M3 18h18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#timeline">Activities</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <p class="eyebrow"><span class="dot"></span> OPEN TO LEARNING &amp; COLLABORATION</p>
+            <h1 class="hero-name">DIYA <span>STARMON</span></h1>
+            <p class="typing-line"><span id="typingText"></span><span class="cursor" aria-hidden="true"></span></p>
+            <p class="hero-desc">
+              1st-year <strong>BCA (Bachelor of Computer Applications)</strong> student at
+              <strong>Jain Deemed to be University Kochi</strong>. Focused on programming with
+              <strong>C++</strong> and <strong>Python</strong>, alongside building clean web pages.
+            </p>
+            <div class="btn-row">
+              <a href="#projects" class="btn-primary">Explore Projects</a>
+              <a href="https://github.com/diya-starmon" target="_blank" rel="noopener noreferrer" class="btn-outline">GitHub Profile</a>
+              <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="section section-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">01 // ABOUT ME</p>
+            <h2 class="section-title">Curious Student. Pure Web Craft.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="card reveal">
+              <h3 class="card-title">Hello, I'm Diya Starmon</h3>
+              <p class="card-desc">
+                I am a first-year Bachelor of Computer Applications (BCA) student at Jain Deemed to be University, Kochi.
+                I enjoy strengthening my programming logic with C++ and Python while building clean, responsive web pages
+                with HTML5 and CSS3.
+              </p>
+              <div class="btn-row">
+                <a href="https://github.com/diya-starmon" target="_blank" rel="noopener noreferrer" class="card-action">github.com/diya-starmon &rsaquo;</a>
+                <a href="https://www.linkedin.com/in/diya-starmon-6aa781432" target="_blank" rel="noopener noreferrer" class="card-action">LinkedIn Profile &rsaquo;</a>
+              </div>
+            </div>
+
+            <div class="about-stats reveal">
+              <div class="card">
+                <div class="stat-value">BCA '26–'29</div>
+                <div class="stat-label">1st-Year Undergraduate</div>
+              </div>
+              <div class="card">
+                <div class="stat-value">Kochi</div>
+                <div class="stat-label">Jain Deemed to be University</div>
+              </div>
+              <div class="card">
+                <div class="stat-value">C++ &amp; Python</div>
+                <div class="stat-label">Core Programming Focus</div>
+              </div>
+              <div class="card">
+                <div class="stat-value">HTML &amp; CSS</div>
+                <div class="stat-label">Web Design Basics</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">02 // TECHNICAL SKILLS</p>
+            <h2 class="section-title">Technologies I Work With &amp; Learn</h2>
+            <p class="section-sub">Focused on strong web fundamentals and problem-solving in my 1st year of BCA.</p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="card reveal">
+              <h3 class="skill-cat">Programming Languages</h3>
+              <div class="tag-list">
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Object-Oriented Basics</span>
+                <span class="skill-tag">Problem Solving</span>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <h3 class="skill-cat">Web Fundamentals</h3>
+              <div class="tag-list">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">Responsive Design</span>
+                <span class="skill-tag">Flexbox &amp; Grid</span>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <h3 class="skill-cat">Tools &amp; Workflow</h3>
+              <div class="tag-list">
+                <span class="skill-tag">Git &amp; GitHub</span>
+                <span class="skill-tag">VS Code</span>
+                <span class="skill-tag">Debugging</span>
+                <span class="skill-tag">Command Line</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filterable Achievements Section -->
+      <section id="achievements" class="section section-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">03 // ACHIEVEMENTS</p>
+            <h2 class="section-title">Milestones &amp; Recognition</h2>
+            <p class="section-sub">Filter milestones by category and preview proof details. Replace [Sample] items with your real milestones.</p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter achievements">
+            <button type="button" class="filter-btn active" data-category="all">All</button>
+            <button type="button" class="filter-btn" data-category="academic">Academic</button>
+            <button type="button" class="filter-btn" data-category="coding">Coding</button>
+            <button type="button" class="filter-btn" data-category="hackathon">Hackathons</button>
+          </div>
+
+          <div class="grid-3" id="achievementsGrid">
+            <article class="card reveal" data-category="coding">
+              <span class="badge-pill">[Sample] Coding</span>
+              <h3 class="card-title">Responsive Portfolio Launch</h3>
+              <p class="card-desc">Built my personal portfolio website to showcase my C++, Python, and web learning journey.</p>
+              <button type="button" class="card-action"
+                data-proof-title="Responsive Portfolio Launch"
+                data-proof-tag="CODING MILESTONE"
+                data-proof-desc="[Placeholder] Attach a screenshot or GitHub repository link verifying your portfolio deployment.">
+                View Proof &rsaquo;
+              </button>
+            </article>
+
+            <article class="card reveal" data-category="academic">
+              <span class="badge-pill">[Sample] Academic</span>
+              <h3 class="card-title">1st-Semester Web Lab Distinction</h3>
+              <p class="card-desc">Completed foundational HTML5 and CSS3 coursework projects with semantic structure and responsive layouts.</p>
+              <button type="button" class="card-action"
+                data-proof-title="1st-Semester Web Lab Distinction"
+                data-proof-tag="ACADEMIC MILESTONE"
+                data-proof-desc="[Placeholder] Replace with your university coursework certificate or grade summary.">
+                View Proof &rsaquo;
+              </button>
+            </article>
+
+            <article class="card reveal" data-category="hackathon">
+              <span class="badge-pill live">Hackathon • 2026</span>
+              <h3 class="card-title">ANAVANDI Hackathon 2026</h3>
+              <p class="card-desc">24-hour moving-bus hackathon hosted by JAIN School of Future from Kochi Campus to Munnar, coding solutions for real-world challenges.</p>
+              <button type="button" class="card-action"
+                data-proof-title="ANAVANDI Hackathon 2026"
+                data-proof-tag="24-HOUR MOVING HACKATHON"
+                data-proof-desc="Participated in the 24-hour moving-bus ANAVANDI Hackathon 2026 hosted by JAIN School of Future, traveling from JAIN Kochi Campus to Munnar while building real-world solutions under pressure. Flagged off by Smt. Priyanka G. IAS, District Collector of Ernakulam.">
+                View Details &rsaquo;
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">04 // PROJECTS</p>
+            <h2 class="section-title">Featured Student Projects</h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="card reveal">
+              <span class="badge-pill live">Portfolio</span>
+              <h3 class="card-title">Personal Portfolio Website</h3>
+              <p class="card-desc">Responsive student portfolio built with HTML5 and CSS3 to highlight my coursework, hackathon experience, and GitHub repositories.</p>
+              <a href="https://github.com/diya-starmon" target="_blank" rel="noopener noreferrer" class="card-action">View on GitHub &rsaquo;</a>
+            </article>
+
+            <article class="card reveal">
+              <span class="badge-pill live">Python</span>
+              <h3 class="card-title">Python Practice: Function &amp; Recursion</h3>
+              <p class="card-desc">Practice exercises and solutions focused on Python functions, modular logic, and recursive problem solving.</p>
+              <a href="https://github.com/diya-starmon/Python-practice-function-and-recursion" target="_blank" rel="noopener noreferrer" class="card-action">Open Repository &rsaquo;</a>
+            </article>
+
+            <article class="card reveal">
+              <span class="badge-pill live">C++</span>
+              <h3 class="card-title">C++ Module 1</h3>
+              <p class="card-desc">Foundational C++ programming exercises covering syntax, control flow, functions, and core problem solving.</p>
+              <a href="https://github.com/diya-starmon/c-plus-plus-Module-1" target="_blank" rel="noopener noreferrer" class="card-action">Open Repository &rsaquo;</a>
+            </article>
+
+            <article class="card reveal">
+              <span class="badge-pill live">Python</span>
+              <h3 class="card-title">SOFT Python Learning</h3>
+              <p class="card-desc">Structured Python learning repository documenting core concepts, scripts, and hands-on coding practice.</p>
+              <a href="https://github.com/diya-starmon/SOFT-Python-Learning" target="_blank" rel="noopener noreferrer" class="card-action">Open Repository &rsaquo;</a>
+            </article>
+
+            <article class="card reveal">
+              <span class="badge-pill live">Python</span>
+              <h3 class="card-title">FS-2 Python Questions</h3>
+              <p class="card-desc">Collection of solved Python questions and practice sets strengthening programming fundamentals.</p>
+              <a href="https://github.com/diya-starmon/FS-2-PYTHON-QUESTIONS" target="_blank" rel="noopener noreferrer" class="card-action">Open Repository &rsaquo;</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section id="certifications" class="section section-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">05 // CERTIFICATIONS</p>
+            <h2 class="section-title">Courses &amp; Credentials</h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="card reveal">
+              <span class="badge-pill">[Sample] Certificate</span>
+              <h3 class="card-title">HTML5 &amp; CSS3 Web Foundations</h3>
+              <p class="card-desc">Covers semantic markup, responsive flexbox/grid layouts, and accessible UI fundamentals.</p>
+              <button type="button" class="card-action"
+                data-proof-title="HTML5 &amp; CSS3 Web Foundations"
+                data-proof-tag="CERTIFICATION PREVIEW"
+                data-proof-desc="[Placeholder] Add your certificate ID, issuer, and verification URL here.">
+                Preview Certificate &rsaquo;
+              </button>
+            </article>
+
+            <article class="card reveal">
+              <span class="badge-pill">[Sample] Certificate</span>
+              <h3 class="card-title">C++ &amp; Python Programming Basics</h3>
+              <p class="card-desc">Covers loops, functions, object-oriented basics, and logical problem solving.</p>
+              <button type="button" class="card-action"
+                data-proof-title="C++ &amp; Python Programming Basics"
+                data-proof-tag="CERTIFICATION PREVIEW"
+                data-proof-desc="[Placeholder] Add your certificate ID, issuer, and verification URL here.">
+                Preview Certificate &rsaquo;
+              </button>
+            </article>
+
+            <article class="card reveal">
+              <span class="badge-pill">[Sample] Certificate</span>
+              <h3 class="card-title">Git &amp; GitHub Version Control</h3>
+              <p class="card-desc">Branching, commits, pull requests, and publishing repositories with documentation.</p>
+              <button type="button" class="card-action"
+                data-proof-title="Git &amp; GitHub Version Control"
+                data-proof-tag="CERTIFICATION PREVIEW"
+                data-proof-desc="[Placeholder] Add your certificate ID, issuer, and verification URL here.">
+                Preview Certificate &rsaquo;
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workshops & Activities Timeline -->
+      <section id="timeline" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">06 // WORKSHOPS &amp; ACTIVITIES</p>
+            <h2 class="section-title">Learning Timeline</h2>
+          </div>
+
+          <div class="timeline">
+            <div class="card timeline-item reveal">
+              <div class="timeline-date">2026 — Present</div>
+              <h3 class="card-title">Started BCA at Jain Deemed to be University Kochi</h3>
+              <p class="card-desc">Began undergraduate studies in Computer Applications, focusing on programming logic and web technologies.</p>
+            </div>
+
+            <div class="card timeline-item reveal">
+              <div class="timeline-date">[Sample] 2026 — Workshop</div>
+              <h3 class="card-title">Frontend Web Development Bootcamp</h3>
+              <p class="card-desc">Hands-on session practicing responsive layouts, CSS variables, and clean semantic HTML5.</p>
+            </div>
+
+            <div class="card timeline-item reveal">
+              <div class="timeline-date">[Sample] 2026 — Activity</div>
+              <h3 class="card-title">University Coding &amp; Developer Club</h3>
+              <p class="card-desc">Participating in peer code reviews, beginner challenges, and collaborative mini-projects.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section section-band">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">07 // EDUCATION</p>
+            <h2 class="section-title">Academic Background</h2>
+          </div>
+
+          <div class="grid-2">
+            <div class="card reveal">
+              <span class="badge-pill live">2026 – 2029</span>
+              <h3 class="card-title">Bachelor of Computer Applications (BCA)</h3>
+              <p class="card-desc">
+                <strong>Jain (Deemed-to-be University), Kochi</strong><br>
+                Currently in 1st Year. Building foundations in Computer Science, Web Design, Programming Principles, and Software Development.
+              </p>
+            </div>
+
+            <div class="card reveal">
+              <span class="badge-pill">Customization Note</span>
+              <h3 class="card-title">Resume &amp; Academic Records</h3>
+              <p class="card-desc">
+                Add your resume file at <code>assets/resume.pdf</code> and profile photo at <code>assets/profile.jpg</code> as listed in the repository README.
+              </p>
+              <a href="#contact" class="card-action">Request Resume &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">08 // CONTACT</p>
+            <h2 class="section-title">Connect With Me</h2>
+            <p class="section-sub">Reach out for student collaborations, web projects, or learning opportunities.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="card reveal">
+              <h3 class="card-title">Direct Links</h3>
+              <p class="card-desc">Always happy to connect with fellow students, developers, and mentors.</p>
+              <div class="contact-links">
+                <a href="mailto:diyastarmon247@gmail.com" class="contact-link">Email: diyastarmon247@gmail.com</a>
+                <a href="https://github.com/diya-starmon" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub: github.com/diya-starmon</a>
+                <a href="https://www.linkedin.com/in/diya-starmon-6aa781432" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn: linkedin.com/in/diya-starmon-6aa781432</a>
+              </div>
+            </div>
+
+            <form class="card reveal" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" rows="4" placeholder="Write your message..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Send Message</button>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built with curiosity and continuous learning by <strong>Diya Starmon</strong> — BCA '26–'29.</p>
+        <div class="footer-links">
+          <a href="https://github.com/diya-starmon" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/diya-starmon-6aa781432" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <!-- Proof Preview Modal -->
+  <div class="modal-backdrop" id="proofModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="badge-pill" id="modalTag">PROOF PREVIEW</span>
+          <h3 class="card-title" id="modalTitle">Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="card-desc" id="modalDesc"></p>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
